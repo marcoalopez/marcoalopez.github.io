@@ -114,9 +114,9 @@ What I work(ed) on, with links to my publications and PDF files.
 
 ## **Links to my research projects' websites**
 
-### **Chlorite project (2026)**
+### **ESRF Chlorite project (2026)**
 
-**Project website**: available soon
+**Project identifier**: https://doi.org/10.15151/ESRF-ES-2503295668
 
 > **What it is about**: The chlorite project stands for *Experimental investigation of the seismic properties of powdered and foliated chlorite aggregates up to 4 GPa and 700℃ (973 K)*. This is a funded proposal (ES-1955) for the European Synchrotron Radiation Facility (ESRF). The study aims to provide the first robust experimental dataset on the elasticity of Mg-rich chlorite (clinochlore), a key mineral and compelling candidate for explaining some unusual seismic features observed in subduction zones, particularly in the mantle wedge. We will use the ID06-LVP beamline, the only worldwide that combines high-P multianvil capability with simultaneous XRD, radiographic imaging and broadband ultrasonic interferometry. Its 360° detector rotation allows the full azimuthal diffraction coverage needed to track textural evolution in situ.
 
@@ -255,6 +255,6 @@ https://ciechanow.ski/ These superb interactive articles by Bartosz Ciechanowski
 
 ---
 
-*This website was last edited on: 2026-10-26  
+*This website was last edited on: 2026-11-18  
 *Content is available under a [CCO public domain dedication](https://creativecommons.org/public-domain/cc0/) unless otherwise noted.*
 *Hosted on GitHub Pages*
