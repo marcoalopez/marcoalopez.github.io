@@ -6,7 +6,7 @@ Welcome to my personal website. I’m Marco, a geoscientist in the Department of
 
 # **Personal details**
 
-**Full name** (name, SURNAME): Marco Antonio LÓPEZ SÁNCHEZ
+**Full name** (first name, FAMILY NAME): Marco Antonio LÓPEZ SÁNCHEZ
 
 **Location**:   
 Office 2.25
@@ -19,7 +19,6 @@ Asturias, SPAIN.
 lopezmarco [to be found at] uniovi [dot] es
 
 **phone**
-
 \+34 98510 3150	 
 
 # **On the web**
@@ -118,7 +117,7 @@ What I work(ed) on, with links to my publications and PDF files.
 
 **Project identifier**: https://doi.org/10.15151/ESRF-ES-2503295668
 
-> **What it is about**: The chlorite project stands for *Experimental investigation of the seismic properties of powdered and foliated chlorite aggregates up to 4 GPa and 700℃ (973 K)*. This is a funded proposal (ES-1955) for the European Synchrotron Radiation Facility (ESRF). The study aims to provide the first robust experimental dataset on the elasticity of Mg-rich chlorite (clinochlore), a key mineral and compelling candidate for explaining some unusual seismic features observed in subduction zones, particularly in the mantle wedge. We will use the ID06-LVP beamline, the only worldwide that combines high-P multianvil capability with simultaneous XRD, radiographic imaging and broadband ultrasonic interferometry. Its 360° detector rotation allows the full azimuthal diffraction coverage needed to track textural evolution in situ.
+> **What it is about**: The chlorite project stands for *Experimental investigation of the seismic properties of powdered and foliated chlorite aggregates up to 4 GPa and 700℃ (973 K)*. This is a funded proposal (ES-1955) for the European Synchrotron Radiation Facility (ESRF). The study aims to provide a robust experimental dataset on the elasticity of Mg-rich chlorite (clinochlore), a key mineral and compelling candidate for explaining some unusual seismic features observed in subduction zones, particularly in the mantle wedge. We will use the ID06-LVP beamline, the only worldwide that combines high-P multianvil capability with simultaneous XRD, radiographic imaging and broadband pulse-echo ultrasonic interferometry. Its 360° detector rotation allows the full azimuthal diffraction coverage needed to track textural evolution in situ.
 
 ### **OUTCROP project (2021-2023)**
 
